@@ -1,0 +1,60 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{College Project (Maths)}
+\author{Drakhshan Perween}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\textbf{GREEN'S THEOREM}
+Green's theorem relates a line integral around a simple, closed plane curve C to a double integral over the two-dimensional region D enclosed by C. 
+\section{Statement}
+Let C be a positively oriented (counterclockwise), piecewise-smooth, simple closed curve in the plane, and let D be the region it encloses. If P(x, y) and Q(x, y) have continuous first partial derivatives on an open region containing D, then
+\[
+\int_c P\,dx + Q\,dy = \int\int_D \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \right) \,dA
+\]
+\section{Vector forms}
+\textbf{Flux (normal) form :}
+\[ 
+\oint_c \textbf{F}.n \,ds = \int\int_D(div \textbf{F}) dA\]
+where, \[ 
+div F = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y}\].
+\section{Example}
+Compute $ \oint_c (y^2 \,dx + 3xy \,dy)$, where c is the boundary of the upper half of the unit disk, oriented counterclockwise.
+
+solution:
+
+\[
+\int\int_D y\,dA = \int_0^\pi \int_0^1 (r\sin \theta) r \,dr\,d\theta
+=\left(\int_0^1 r^2 \,dr \right) \left(\int_0^\pi \sin\theta \,d\theta\right)
+= \frac{1}{3}\cdot 2
+= \frac{2}{3}\]
+
+
+\textbf{STOKE'S THEOREM}
+Stokes' theorem (also called the Kelvin–Stokes theorem) generalizes Green's theorem to three dimensions, relating a line integral around a closed 3D boundary curve C to a surface integral of the curl of a vector field over an open surface S bounded by C.
+\section{Statement}
+Let S be an oriented, piecewise-smooth surface in 3D whose boundary C is a simple closed curve, oriented consistently with S (the right-hand rule: thumb along the normal n, fingers curl along C). If F = ⟨P, Q, R⟩ has continuous first partials on an open region containing S, then
+
+\[
+\oint_c \textbf{F}\cdot\,dr = \int\int_S (\nabla\times \textbf{F})\cdot\,dS = \int\int_S (\nabla\times \textbf{F})\cdot \textbf{n} \,dS\]
+\section{Example}
+Let f = {z,x,y}, and let S be the part of $z= 1-x^2-y^2$
+above the xy-plane, oriented upward. It's boundary C is the unit circle, counterclockwise from above.
+
+solution:
+
+Surface side: $ curl \textbf{F} = {1,1,1}, and \,dS = \,dA, so $
+\[ 
+\int\int_D (2x+2y+1)\,dA = 0+0+\pi = \pi\]
+(the x and y terms vanish by symmetry, and the 1 gives the disk area).
+
+Line side: with $$ r = {\cos t, \sin t, 0 }, we get f = {0, \cos t, \sin t} and dr = {-\sin t, \cos t, 0}\,dt $$, so 
+\[ 
+\textbf{F} \cdot\,dr = \int_0^2\pi \cos^2 t\,dt = \pi\]
+
+\end{document}
+
+
